@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ff1493">
+    <title>Catálogo de Productos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+<body id="arriba">
+    <header>
+        <span><img src="img/logo.png" alt="logo"></span>
+
+        <input type="checkbox" id="btn-menu">
+        <label for="btn-menu" class="btn-menu" aria-label="Abrir o cerrar el menú">☰</label>
+
+        <nav class="menu" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a class="activo" aria-current="page" href="catalogo.html">Catálogo de Productos</a></li>
+                <li><a href="tips-y-recetas.html">Tips y Recetas</a></li>
+                <li><a href="interaccion.html">Interacción</a></li>
+                <li><a href="contacto.html">Contáctanos</a></li>
+            </ul>
+        </nav>
+
+        <label for="btn-menu" class="menu-fondo" aria-hidden="true"></label>
+    </header>
+
+    <div id="catálogo">
+        <h2>Herramientas de Moldeado y Utensilios Minoritarios.</h2>
+
+        <div class="reseña">
+            <p>
+                Reúne los implementos de apoyo que hacen más cómodo y preciso el trabajo en la cocina, entre ellos boquillas, espátulas, brochas de silicona, cortadores de masa y tazas medidoras. Son herramientas prácticas del día a día que ayudan a medir mejor, decorar con detalle y avanzar con mayor comodidad en cada receta.
+            </p>
+        </div>
+
+        <div class="categoría">
+            <article class="imagen">
+                <img loading="lazy" decoding="async" src="img/boquillas.jpg" alt="Boquillas">
+                <p>Boquillas para mangas pasteleras.</p>
+                <span class="precio">Ref: 4.50</span>
+            </article>
+            <div class="tablas">
+                <details class="tabla">
+                    <summary>
+                        <span class="tabla-texto"><h3>Busca tu Producto.</h3></span>
+                    </summary>
+
+                    <ul>
+                        <li>Boquillas para mangas pasteleras. — Ref: 4.50</li>
+                        <li>Espátula. — Ref: 3.00</li>
+                        <li>Brocha de silicona para repostería. — Ref: 3.00</li>
+                        <li>Cortadores de masa con borde festoneado. — Ref: 4.75</li>
+                        <li>Tazas para medida. — Ref: 3.00</li>
+                    </ul>
+                </details>
+            </div>
+        </div>
+
+        <center>
+        <a class="conoce-boton" href="catalogo.html">Volver al Catálogo de Productos</a>
+        </center>
+    </div>
+
+    <footer id="abajo">
+        <div class="footer-contenido">
+            <div class="footer-marca">
+                <img src="img/logo-uptaeb.png" alt="logo de la UPTAEB" loading="lazy">
+                <p><strong>Universidad Politécnica Territorial <br>Andrés Eloy Blanco</strong></p>
+            </div>
+
+            <div class="footer-bloque">
+                <strong class="footer-titulo">Redes</strong>
+                <div class="footer-redes">
+                    <a href="https://www.instagram.com/tienditadonaadela2/" target="_blank" rel="noopener noreferrer">
+                        <img src="img/instagram-footer.png" alt="" loading="lazy">
+                        Instagram
+                    </a>
+                    <a href="https://www.tiktok.com/@tienditadonaadela2/" target="_blank" rel="noopener noreferrer">
+                        <img src="img/tiktok-footer.png" alt="" loading="lazy">
+                        TikTok
+                    </a>
+                    <a href="https://wa.me/584120539116" target="_blank" rel="noopener noreferrer">
+                        <img src="img/whatsapp-footer.png" alt="" loading="lazy">
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-equipo">
+                <div class="footer-bloque">
+                    <strong class="footer-titulo">Desarrolladores</strong>
+                    <p>Cesar Ortiz<br>Joscarluis Escalona<br>Stefanía Flores<br>Maykel Ortiz</p>
+                </div>
+                <div class="footer-bloque">
+                    <strong class="footer-titulo">Tutores</strong>
+                    <p><b>Tutor: </b>Ing. Dionel Linarez <br> <b>Tutor asesor:</b> Ing. Maira Arroyo</p>
+                </div>
+            </div>
+        </div>
+
+        <p class="derechos">© 2026 Tiendita Doña Adela. Todos los derechos reservados. <br>Quíbor, Municipio Jiménez, Estado Lara, Venezuela.</p>
+    </footer>
+     <div class="botones-scroll" aria-label="Desplazamiento rápido">
+        <a href="#arriba" title="Subir al inicio" aria-label="Subir al inicio">↑</a>
+        <a href="#abajo" title="Bajar al final" aria-label="Bajar al final">↓</a>
+    </div>
+</body>
+</html>
